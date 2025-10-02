@@ -21,19 +21,6 @@ The **Knapsack Problem** is a classic optimization problem:
 
 ---
 
-## Items Used
-The items are represented using a `namedtuple`:
-
-```python
-Thing = namedtuple("Thing", ["name", "value", "weight"])
-
-things = [
-    Thing("Laptop", 500, 2200),
-    Thing("Headphones", 150, 160),
-    Thing("Coffee Mug", 60, 350),
-    Thing("Notepad", 40, 333),
-    Thing("Water Bottle", 30, 192)
-]
 ## How it works
 Genome Representation:
 Each candidate solution is a binary list (e.g. [1,0,1,0,1]), where 1 means the item is included, 0 means excluded.
@@ -56,3 +43,19 @@ Randomly flips some genes (0 ↔ 1) with a given probability.
 
 Evolution:
 Runs for a maximum number of generations or until fitness limit is reached.
+
+## Items Used
+The items are represented using a `namedtuple`:
+
+```python
+Thing = namedtuple("Thing", ["name", "value", "weight"])
+
+things = [
+    Thing("Laptop", 500, 2200),
+    Thing("Headphones", 150, 160),
+    Thing("Coffee Mug", 60, 350),
+    Thing("Notepad", 40, 333),
+    Thing("Water Bottle", 30, 192)
+]
+
+
